@@ -5,10 +5,13 @@
 Right now, the project can be installed on Ubuntu Linux, or it can be run in GitHub Codespace. Ubuntu support is documented on the top level Readme page. GitHub Codespace setup documentation is not written yet (as of Oct 22, 2023). Tasks:
 
 ### 1.1. Add GitHub Codespace setup documentation
+This will help developers come up to speed and do coding in GitHub Codespace.
 
 ### 1.2. Port to Windows, and add Windows setup documentation.
+This will help developers working on Windows. The production setup will still be an Ubuntu setup - the Windows environment is for development only.
 
 ### 1.3. Port to Macbook environment, and add Macbook setup documentation.
+This will help developers working on Mac.
 
 ## 2. Ingestion features
 
