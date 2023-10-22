@@ -17,6 +17,8 @@ This will help developers working on Mac.
 
 ### 2.1. Add analytiq-docstore documentation
 
+The analytiq-docstore format is pretty simple, but needs to be documented. The ingestion pipelines will write to the docstore directly (at least in the initial implementation). In a later phase, the ingestion pipelines can write to the docstore through new APIs we can implement.
+
 ### 2.2. Implement scraper for [Lexington Public Records Portal](http://records.lexingtonma.gov/weblink/Browse.aspx?dbid=0&cr=1).
    * Needs to save output to analytiq-docstore format
 
