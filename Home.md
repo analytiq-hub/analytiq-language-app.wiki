@@ -20,10 +20,10 @@ This will help developers working on Mac.
 The analytiq-docstore format is pretty simple, but needs to be documented. The ingestion pipelines will write to the docstore directly (at least in the initial implementation). In a later phase, the ingestion pipelines can write to the docstore through new APIs we can implement.
 
 ### 2.2. Implement scraper for [Lexington Public Records Portal](http://records.lexingtonma.gov/weblink/Browse.aspx?dbid=0&cr=1).
-   * Needs to save output to analytiq-docstore format
+Needs to save output to analytiq-docstore format
 
 ### 2.3. Implement similar scraper for https://www.lexingtonma.gov/, starting with the budget docs at https://www.lexingtonma.gov/360/Budget
-   * Needs to save output to analytiq-docstore format
+Needs to save output to analytiq-docstore format
 
 ## 3. Parser support
 ### 3.1. Fix PDF parser issues where text is parsed as italics instead of plain text.
